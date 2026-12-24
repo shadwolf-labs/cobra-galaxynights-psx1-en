@@ -5,6 +5,9 @@
   (MD5 72276f0a...): https://github.com/shadwolf-labs/cobra-galaxynights-psx1-en
 - Before publishing: Japanese text moved to script/ja/ (the tools read it from there), private folder paths taken out.
 - work/ds now also accepts a game controller (Circle = B) beside the keyboard.
+- Cleaned up (user's request): captures/, work/disc, new, cache, movie, asr, audio and the second DuckStation (ds4) deleted. Kept: test_g3,
+  work/release, work/ds (the user's memory card and saved spot), the small scripts in work/. To work on the game again:
+  python -X utf8 -I tools/disc.py extract "<Track 1>.bin" work/disc, then insert.py, menus.py, moviesubs.py / programs.py, build_disc.py.
 - Next step: none here, except reports from players.
 
 ## 2026-12-23 (later) - the whole game is in English: test disc g3, ready for the user's review

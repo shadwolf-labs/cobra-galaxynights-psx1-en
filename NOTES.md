@@ -44,7 +44,7 @@ First survey 2026-12-22 (from the Claude app, scripts in tools/survey/).
 ## Emulator
 - AUTO-PLAY waits for a button on page 03-03 in the ORIGINAL too. work/play2.py plays chapters from a saved state at chapter select,
   pressing CIRCLE every 130 frames.
-- DuckStation: own copy in work/ds (second one: set DS_DIR=ds4). It reads the memory card file afresh when a state is loaded; its key presses
+- DuckStation: own copy in work/ds (DS_DIR = another copy in work/). It reads the memory card file afresh when a state is loaded; its key presses
   sometimes get lost on a busy PC, so use PCSX-Redux for long menu walks (work/boff.py). SAVE DATA is only possible during the story.
 - Whisper: int8 fails on this graphics card; float16 is right (tools/asr.py).
 - Disc = Redump: Track 1 CRC32 9BB97850, MD5 d04bc139..., SHA-1 2c0a53e2... (Redump data in the libretro database).
