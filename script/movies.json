@@ -1,0 +1,159 @@
+{
+ "RET": {
+  "clear": [
+   [
+    0,
+    160,
+    320,
+    228
+   ]
+  ],
+  "pitch": 15,
+  "text": [
+   [
+    1,
+    62,
+    null,
+    69,
+    164,
+    [
+     "FRANK, HURRY UP!",
+     "THE GUARD'S DUE ANY MINUTE!"
+    ]
+   ],
+   [
+    63,
+    134,
+    null,
+    69,
+    164,
+    [
+     "SHUT UP, WILL YA?",
+     "I CAN'T CRACK THIS WITH YOU",
+     "YAPPING AT ME!"
+    ]
+   ],
+   [
+    135,
+    258,
+    null,
+    69,
+    164,
+    [
+     "OH, PLEASE! WHO WAS IT THAT",
+     "BEGGED ME TO COME, 'CAUSE HE",
+     "WAS SCARED TO GO ALONE?"
+    ]
+   ],
+   [
+    259,
+    326,
+    null,
+    69,
+    164,
+    [
+     "LIKE HELL! I'D NEVER SAY THAT!",
+     "I'D SOONER BRING ALONG A..."
+    ]
+   ],
+   [
+    327,
+    360,
+    null,
+    69,
+    164,
+    [
+     "WHAT'S WRONG?"
+    ]
+   ],
+   [
+    361,
+    417,
+    null,
+    69,
+    164,
+    [
+     "OH, NO...",
+     "I CUT THE WRONG WIRE!"
+    ]
+   ],
+   [
+    418,
+    472,
+    null,
+    69,
+    164,
+    [
+     "WHAAAT?!",
+     "WHAT'S GONNA HAPPEN TO US?!"
+    ]
+   ]
+  ]
+ },
+ "CLOCK": {
+  "clear": [
+   [
+    221,
+    106,
+    285,
+    189
+   ],
+   [
+    285,
+    106,
+    299,
+    164
+   ]
+  ],
+  "pitch": 12,
+  "text": [
+   [
+    1,
+    999,
+    258,
+    0,
+    97,
+    [
+     "THIS",
+     "ARENA",
+     "MAKES ENERGY",
+     "VISIBLE! YOU'LL",
+     "SEE THEIR",
+     "FIGHTING",
+     "SPIRITS",
+     "COLLIDE!!"
+    ]
+   ]
+  ]
+ },
+ "GIZARA": {
+  "clear": [
+   [
+    52,
+    73,
+    131,
+    146
+   ]
+  ],
+  "pitch": 12,
+  "text": [
+   [
+    1,
+    999,
+    90,
+    0,
+    66,
+    [
+     "THE PLANS",
+     "SAY THIRTEEN",
+     "WARRIORS",
+     "WERE CHOSEN",
+     "FOR THE RAID",
+     "TO RETAKE",
+     "SHEBA",
+     "CASTLE..."
+    ]
+   ]
+  ]
+ }
+}

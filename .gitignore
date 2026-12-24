@@ -1,0 +1,26 @@
+# Original disc and test discs: never commit
+*.bin
+!/tools/fonts/font8.bin
+*.cue
+*.iso
+*.xdelta
+/test_*/
+/release_*/
+# Anything extracted from the disc, and test output
+/work/
+/captures/
+# Emulator files
+*.mcd
+*.mcr
+*.sav
+*.sstate
+__pycache__/
+# The game's Japanese text
+/script/ja/
+/script/*.xlsx
+# Tried, not used
+/tools/fonts/comicrelief_*
+/tools/fonts/patrickhandsc_*
+# Private working notes
+/CLAUDE.md
+/CLAUDE_CODE_PROMPT.md

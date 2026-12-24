@@ -1,0 +1,12 @@
+{"50": ["There is no memory card", "in slot 1."],
+ "51": ["Not enough free blocks on", "the memory card in slot 1."],
+ "52": ["The memory card in slot 1", "is not formatted.", "Format it?"],
+ "53": ["The memory card in slot 1", "is not formatted.", "Format it?"],
+ "54": ["Save complete."], "55": ["Save failed."], "56": ["Load complete."], "57": ["Load failed."],
+ "58": ["The memory card in slot 1", "has no data for this game."],
+ "59": ["Loading..."], "60": ["Saving..."], "61": ["Formatting..."],
+ "62": ["Accessing the", "   memory card..."],
+ "63": ["The memory card in slot 1", "has no saved reading data."],
+ "64": ["Overwrite?"],
+ "card": [["Total Direction", 78, 26], ["Buichi Terasawa", 122, 34]],
+ "credit": ["Translation by shadwolf-labs", 184]}
