@@ -5,6 +5,8 @@ An English fan translation of *PlayStation Comic: Space Adventure Cobra - Galaxy
 **shadwolf-labs**. The game shows Buichi Terasawa's manga page by page and panel by panel, with full voice acting, music
 and movies.
 
+**Also known as:** PlayStation Comic: Cobra - Galaxy Nights. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0.** Download it from [Releases](../../releases/latest).
 
 ## Screenshots
